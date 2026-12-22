@@ -1,8 +1,8 @@
 cask "coco" do
-  version "1.29.0"
-  sha256 "1ae912da26e4259e1beeffc02a6ed74a5f146289c993b1268fc39bfac174c24e"
+  version "1.30.0"
+  sha256 "6eee61b6dc67e2cc393f9fd1c267dd3e0cac11408ef7ea80e86fbd25842bb3d4"
 
-  url "https://raw.githubusercontent.com/butterflydream-ai/Coco/sparkle-v1.29.0-b1797919757/Coco-#{version}-macos.dmg",
+  url "https://raw.githubusercontent.com/butterflydream-ai/Coco/sparkle-v1.30.0-b1797921493/Coco-#{version}-macos.dmg",
       verified: "raw.githubusercontent.com/butterflydream-ai/Coco/"
   name "Coco"
   desc "Keyboard-driven launcher with clipboard history and plugins"
